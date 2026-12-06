@@ -13,8 +13,8 @@
 ┌──(anurag㉿arch)-[~]
 └─❯ cat about.txt
 
-# CSE · IIIT Bhopal · Semester II
-# Typing ~75 wpm · Thinks in loops · Sleeps in diffs
+# CSE · IIIT Bhopal · Semester IV
+# Typing ~80 wpm · Thinks in loops · Sleeps in diffs
 ```
 
 ---
@@ -23,9 +23,9 @@
 ┌──(anurag㉿arch)-[~]
 └─❯ uname -a && lsblk
 
-├─ primary    Arch Linux   # daily driver, btw
-├─ security   Kali Linux   # when things get interesting
-└─ air-gap    Tails OS     # leaves no trace, as intended
+├─ primary    Windows + WSL   # daily driver, btw
+├─ security   Kali Linux      # when things get interesting
+└─ air-gap    Tails OS        # leaves no trace, as intended
 ```
 
 ---
@@ -69,8 +69,7 @@
 ```bash
 ┌──(anurag㉿kali)-[~]
 └─❯ cat notes/networks-and-privacy.txt
-
-# Not writing this to impress anyone.
+    
 # Just things I was curious about and went deep on.
 
 ├─ Tor circuit routing · .onion address derivation
